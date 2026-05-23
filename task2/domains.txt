@@ -1,0 +1,10 @@
+google.com
+github.com
+youtube.com
+stackoverflow.com
+reddit.com
+wikipedia.org
+amazon.com
+cloudflare.com
+twitter.com
+linkedin.com
