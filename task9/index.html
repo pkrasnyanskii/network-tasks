@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Network Tasks</title>
+  <style>
+    body { font-family: monospace; background: #0d1117; color: #c9d1d9; padding: 40px; }
+    h1 { color: #58a6ff; }
+    .task { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin: 16px 0; }
+    .task h2 { color: #3fb950; margin: 0 0 8px; }
+    .task p { margin: 4px 0; color: #8b949e; }
+    .badge { display: inline-block; background: #238636; color: #fff; border-radius: 4px; padding: 2px 8px; font-size: 12px; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Network Tasks</h1>
+  <p style="color:#8b949e">Практические задания по сетям &nbsp;·&nbsp;
+    <a href="https://github.com/pkrasnyanskii/network-tasks" style="color:#58a6ff" target="_blank">github.com/pkrasnyanskii/network-tasks</a>
+  </p>
+
+  <div class="task">
+    <h2>Task 1 — Ping + Traceroute <span class="badge">Go</span></h2>
+    <p>Пингует 10 доменов, собирает RTT / min / max / packet loss → CSV</p>
+    <p>Утилита traceroute на сырых ICMP-сокетах</p>
+  </div>
+
+  <div class="task">
+    <h2>Task 2 — DNS + Traceroute → CSV <span class="badge">Python</span></h2>
+    <p>DNS A-запросы для 10 доменов, traceroute до каждого IP, результаты в CSV</p>
+  </div>
+
+  <div class="task">
+    <h2>Task 3 — SSH без пароля <span class="badge">PowerShell</span></h2>
+    <p>Аутентификация по Ed25519-ключу, git push без пароля</p>
+    <p>Анализ TCP handshake и TLS-шифрования через tcpdump / Wireshark</p>
+  </div>
+
+  <div class="task">
+    <h2>Task 9 — Публичный доступ <span class="badge">ngrok</span></h2>
+    <p>Локальный сервер доступен из интернета через ngrok-туннель</p>
+    <p>Эта страница — и есть демонстрация</p>
+  </div>
+</body>
+</html>
